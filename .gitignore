@@ -1,8 +1,11 @@
-.venv/
+node_modules/
 __pycache__/
 *.pyc
-gesture_model.pkl
-gesture_data/
-hand_landmarker.task
-gesture_mappings.json
+.env
+dist/
+.venv/
+models/*.pkl
+models/*.json
+data/gestures/
+data/gestures.json
 .DS_Store

@@ -1,7 +1,0 @@
-flask
-opencv-python
-mediapipe
-scikit-learn
-joblib
-pyautogui
-numpy

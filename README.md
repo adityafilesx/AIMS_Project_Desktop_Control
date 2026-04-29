@@ -1,4 +1,4 @@
-# AIMS Project Desktop Control
+# OrchDesk-A unified system for seamless desktop automation and control
 
 AIMS Project Desktop Control is a desktop agent and supporting tooling for controlling and automating tasks on client machines as part of the AIMS Project. This repository contains the desktop-control client, configuration examples, documentation, and development notes.
 
